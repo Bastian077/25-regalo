@@ -69,12 +69,12 @@
     <h1>¿Parece que el ladrón dejo un acertijo?</h1>
     <p id="acertijo"> 
       no hubo ni sol, pero tampoco frio, en ese clima templado sentados bajo el piso, 
-      se nos olvido llevar las cabijas, para que el monte nos acariciara el traserito
+      se nos olvido llevar las cobijas, y ese monte estaba mas frio que cualquier otro hielo,
       en ese dichiso parke se creo el mejor destino. ¿que fue?
     </p>
 
     <input id="respuesta" type="text" placeholder="Escribe tu respuesta..." autocomplete="off" />
-    <button onclick="comprobar()">Revelar ubicación</button>
+    <button onclick="comprobar()">Responder</button>
     <div class="error" id="error"></div>
 
     <div class="ubicacion" id="ubicacion">
@@ -86,7 +86,7 @@
   <script>
     // Configura aquí tu respuesta (sin tildes para evitar fallos) y la zona de su casa
     const RESPUESTA_CORRECTA = "primer beso";
-    const UBICACION_CASA = "debajo del tronco donde cerca nos sentamos, esta un parel que revelara tu regalo.";
+    const UBICACION_CASA = "debajo del tronco donde cerca nos sentamos, esta un papel que revelara tu regalo.";
 
     function normalizar(texto) {
       return texto
